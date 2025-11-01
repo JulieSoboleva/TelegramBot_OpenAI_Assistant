@@ -1,0 +1,10 @@
+langchain>=0.2.10
+langchain-core>=0.2.38
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+openai>=1.0.0
+langfuse>=2.37.0
+langchain_gigachat
+python-telegram-bot==20.6
+python-dotenv
